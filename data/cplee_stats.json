@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.psychology.ca.gov/applicants/exams/statistics.shtml",
-  "last_updated": "2026-11-13T20:40:26Z",
+  "last_updated": "2026-12-28T23:11:10Z",
   "years": {
     "2008": {
       "complete": true,
@@ -2221,21 +2221,39 @@
         },
         {
           "month": "September",
-          "candidates": 139,
-          "passed": 95,
-          "pct_passed": 68.35,
+          "candidates": 138,
+          "passed": 94,
+          "pct_passed": 68.12,
           "first_timers": 117,
           "first_time_passed": 78,
           "pct_first_time_passed": 66.67
+        },
+        {
+          "month": "October",
+          "candidates": 99,
+          "passed": 83,
+          "pct_passed": 83.84,
+          "first_timers": 54,
+          "first_time_passed": 44,
+          "pct_first_time_passed": 81.48
+        },
+        {
+          "month": "November",
+          "candidates": 101,
+          "passed": 70,
+          "pct_passed": 69.31,
+          "first_timers": 67,
+          "first_time_passed": 44,
+          "pct_first_time_passed": 65.67
         }
       ],
       "total": {
-        "candidates": 769,
-        "passed": 552,
-        "pct_passed": 71.78,
-        "first_timers": 602,
-        "first_time_passed": 439,
-        "pct_first_time_passed": 72.92
+        "candidates": 968,
+        "passed": 704,
+        "pct_passed": 72.73,
+        "first_timers": 723,
+        "first_time_passed": 527,
+        "pct_first_time_passed": 72.89
       }
     }
   }
